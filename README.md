@@ -238,24 +238,6 @@ CANCELLED
 - **Integration APIs**: External service integrations
 - **Mobile Interface**: User-friendly mobile app
 
-## 📄 License
-
-MIT License - see LICENSE file for details.
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Add comprehensive tests
-4. Ensure all tests pass
-5. Submit a pull request
-
-## 📞 Support
-
-For questions or issues:
-- Create an issue in the repository
-- Check the test examples for usage patterns
-- Review the contract source code for implementation details
 
 ## 🎉 Project Status
 
