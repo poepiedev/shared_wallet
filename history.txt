@@ -1,0 +1,2 @@
+#V2
+(contract-call? .shared-wallet check-is-owner tx-sender)

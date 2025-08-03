@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: shared-wallet
+            expected-sender: ST3NCAP02VXT1TYFVTGV38V5EJS9G2AMGB9FWXR8B
+            cost: 73330
+            path: contracts/shared-wallet.clar
+            anchor-block-only: true
+            clarity-version: 2
+      epoch: "2.4"

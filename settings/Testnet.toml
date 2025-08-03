@@ -1,0 +1,16 @@
+[network]
+name = "testnet"
+node_rpc_address = "https://api.testnet.hiro.so"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "pottery budget blade best inform bid version apple blame juice injury sentence hurt attract nose ill album spread return fever group decade kingdom raven"
+# Address: ST3NCAP02VXT1TYFVTGV38V5EJS9G2AMGB9FWXR8B
+
+[accounts.owner1]
+mnemonic = "pottery budget blade best inform bid version apple blame juice injury sentence hurt attract nose ill album spread return fever group decade kingdom raven"
+# Address: ST3NCAP02VXT1TYFVTGV38V5EJS9G2AMGB9FWXR8B
+
+[accounts.owner2]
+mnemonic = "sell invite acquire kitten bamboo drastic jelly vivid peace spawn twice guilt pave pen trash pretty park cube fragile unaware remain midnight betray rebuild"
+# Address: ST1SJ3DTE5DN7X54YDH5D64R3BCB6A2AG2ZQ8YPD5

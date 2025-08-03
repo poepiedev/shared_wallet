@@ -1,0 +1,29 @@
+{
+  "name": "shared-wallet",
+  "version": "1.0.0",
+  "description": "Simple 2-of-2 multi-signature shared wallet smart contract",
+  "main": "index.js",
+  "scripts": {
+    "test": "clarinet test",
+    "check": "clarinet check",
+    "console": "clarinet console",
+    "deploy:testnet": "clarinet deployments apply --testnet",
+    "deploy:mainnet": "clarinet deployments apply --mainnet",
+    "generate-deployment": "clarinet deployments generate --testnet --medium-cost"
+  },
+  "keywords": [
+    "stacks",
+    "clarity",
+    "multisig",
+    "wallet",
+    "blockchain"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "clarinet": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
